@@ -1,0 +1,25 @@
+name: Pruebauno
+version: '1.0-SNAPSHOT'
+main: org.prueba.pruebauno.Pruebauno
+authors: [kopijs]
+description: Plugin de prueba
+commands:
+  saludo:
+    description: Muestra un mensaje de prueba
+    usage: /saludo
+  health:
+    description: Rellena la vida de un jugador
+    usage: /health
+  feed:
+    description: Rellena la barra de comidas
+    usage: /feed
+    permission: pruebauno.feed
+
+permissions:
+  pruebauno.feed:
+    description: Permite usar el /feed para quien lo ejecuta.
+    default: true
+
+  pruebauno.feed.others:
+    description: Permite usar el /feed para aplicarlo en otro jugador.
+    default: op
